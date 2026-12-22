@@ -42,8 +42,13 @@ The population [covariance][covariance] of two finite size populations of size `
 <!-- <equation class="equation" label="eq:population_covariance" align="center" raw="\operatorname{\mathrm{cov_N}} = \frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu_x)(y_i - \mu_y)" alt="Equation for the population covariance."> -->
 
 ```math
-\mathop{\mathrm{cov_N}} = \frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu_x)(y_i - \mu_y)
+\mathop{\mathrm{\mathrm{cov_N}}} = \frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu_x)(y_i - \mu_y)
 ```
+
+<!-- <div class="equation" align="center" data-raw-text="\operatorname{\mathrm{cov_N}} = \frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu_x)(y_i - \mu_y)" data-equation="eq:population_covariance">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/dcovarmtk/docs/img/equation_population_covariance.svg" alt="Equation for the population covariance.">
+    <br>
+</div> -->
 
 <!-- </equation> -->
 
@@ -55,6 +60,11 @@ where the population means are given by
 \mu_x = \frac{1}{N} \sum_{i=0}^{N-1} x_i
 ```
 
+<!-- <div class="equation" align="center" data-raw-text="\mu_x = \frac{1}{N} \sum_{i=0}^{N-1} x_i" data-equation="eq:population_mean_for_x">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/dcovarmtk/docs/img/equation_population_mean_for_x.svg" alt="Equation for the population mean for first array.">
+    <br>
+</div> -->
+
 <!-- </equation> -->
 
 and
@@ -65,6 +75,11 @@ and
 \mu_y = \frac{1}{N} \sum_{i=0}^{N-1} y_i
 ```
 
+<!-- <div class="equation" align="center" data-raw-text="\mu_y = \frac{1}{N} \sum_{i=0}^{N-1} y_i" data-equation="eq:population_mean_for_y">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/dcovarmtk/docs/img/equation_population_mean_for_y.svg" alt="Equation for the population mean for second array.">
+    <br>
+</div> -->
+
 <!-- </equation> -->
 
 Often in the analysis of data, the true population [covariance][covariance] is not known _a priori_ and must be estimated from samples drawn from population distributions. If one attempts to use the formula for the population [covariance][covariance], the result is biased and yields a **biased sample covariance**. To compute an **unbiased sample covariance** for samples of size `n`,
@@ -72,8 +87,13 @@ Often in the analysis of data, the true population [covariance][covariance] is n
 <!-- <equation class="equation" label="eq:unbiased_sample_covariance" align="center" raw="\operatorname{\mathrm{cov_n}} = \frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x}_n)(y_i - \bar{y}_n)" alt="Equation for computing an unbiased sample variance."> -->
 
 ```math
-\mathop{\mathrm{cov_n}} = \frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x}_n)(y_i - \bar{y}_n)
+\mathop{\mathrm{\mathrm{cov_n}}} = \frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x}_n)(y_i - \bar{y}_n)
 ```
+
+<!-- <div class="equation" align="center" data-raw-text="\operatorname{\mathrm{cov_n}} = \frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x}_n)(y_i - \bar{y}_n)" data-equation="eq:unbiased_sample_covariance">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/dcovarmtk/docs/img/equation_unbiased_sample_covariance.svg" alt="Equation for computing an unbiased sample variance.">
+    <br>
+</div> -->
 
 <!-- </equation> -->
 
@@ -85,6 +105,11 @@ where sample means are given by
 \bar{x} = \frac{1}{n} \sum_{i=0}^{n-1} x_i
 ```
 
+<!-- <div class="equation" align="center" data-raw-text="\bar{x} = \frac{1}{n} \sum_{i=0}^{n-1} x_i" data-equation="eq:sample_mean_for_x">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/dcovarmtk/docs/img/equation_sample_mean_for_x.svg" alt="Equation for the sample mean for first array.">
+    <br>
+</div> -->
+
 <!-- </equation> -->
 
 and
@@ -94,6 +119,11 @@ and
 ```math
 \bar{y} = \frac{1}{n} \sum_{i=0}^{n-1} y_i
 ```
+
+<!-- <div class="equation" align="center" data-raw-text="\bar{y} = \frac{1}{n} \sum_{i=0}^{n-1} y_i" data-equation="eq:sample_mean_for_y">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/dcovarmtk/docs/img/equation_sample_mean_for_y.svg" alt="Equation for the sample mean for second array.">
+    <br>
+</div> -->
 
 <!-- </equation> -->
 

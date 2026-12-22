@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,9 @@
 
 <details>
 
+-   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`0814dde`](https://github.com/stdlib-js/stdlib/commit/0814dde581658b5ef3112f3cb16469e390d02529) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`dda853b`](https://github.com/stdlib-js/stdlib/commit/dda853b84ac2f3ade4a0273009dcf61e96e880c9) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dcovarmtk` [(#17418)](https://github.com/stdlib-js/stdlib/pull/17418) _(by yashkakkar3, Athan Reines)_
 -   [`c1e9c60`](https://github.com/stdlib-js/stdlib/commit/c1e9c607632187acb89eff6bf4f6021b77ed4ec5) - **docs:** update copy _(by Athan Reines)_
 -   [`0e0ce70`](https://github.com/stdlib-js/stdlib/commit/0e0ce70e130c62b90f7d1de555133eacfa1b77eb) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
